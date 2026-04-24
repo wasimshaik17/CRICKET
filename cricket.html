@@ -14,33 +14,79 @@
 
     <!-- Navigation -->
     <nav>
-        <a href="#">Home</a>
-        <a href="#">Players</a>
-        <a href="#">Matches</a>
-        <a href="#">Contact</a>
+        <a href="#home">Home</a>
+        <a href="#players">Players</a>
+        <a href="#matches">Matches</a>
+        <a href="#contact">Contact</a>
     </nav>
 
-    <!-- Main Section -->
-    <section class="container">
-
+    <!-- HOME -->
+    <section id="home" class="container">
         <div class="card">
-            <img src="bat.jpg" alt="Cricket Bat">
-            <h2>Cricket Bat</h2>
-            <p>Used by players to hit the ball and score runs.</p>
+            <img src="bat.jpg">
+            <h2>Powerful Batting</h2>
+            <p>Experience the thrill of hitting boundaries.</p>
         </div>
 
         <div class="card">
-            <img src="ball.jpg" alt="Cricket Ball">
-            <h2>Cricket Ball</h2>
-            <p>Bowled by the bowler to take wickets.</p>
+            <img src="ball.jpg">
+            <h2>Fast Bowling Action</h2>
+            <p>Watch bowlers deliver powerful balls.</p>
         </div>
 
         <div class="card">
-            <img src="stumps.jpg" alt="Cricket Stumps">
-            <h2>Stumps</h2>
-            <p>Target for the bowler to get batsman out.</p>
+            <img src="stumps.jpg">
+            <h2>Wicket Moments</h2>
+            <p>Exciting wicket-taking action.</p>
         </div>
+    </section>
+<!-- PLAYERS -->
+<section id="players" class="container">
 
+    <div class="card">
+        <img src="dhoni.jpg">
+        <h2>MS Dhoni</h2>
+        <p>Legendary finisher and one of India's greatest captains. Known for his calm mindset and match-winning abilities.</p>
+    </div>
+
+    <div class="card">
+        <img src="rohit.jpg">
+        <h2>Rohit Sharma</h2>
+        <p>Known as the Hitman, famous for scoring big hundreds and elegant batting style in international cricket.</p>
+    </div>
+
+</section>
+
+    <!-- MATCHES -->
+    <section id="matches">
+        <h2>🏏 Recent Matches</h2>
+
+        <table>
+            <tr>
+                <th>Match</th>
+                <th>Teams</th>
+                <th>Venue</th>
+                <th>Winner</th>
+            </tr>
+
+            <tr><td>1</td><td>India vs Australia</td><td>Mumbai</td><td>India</td></tr>
+            <tr><td>2</td><td>England vs Pakistan</td><td>London</td><td>England</td></tr>
+            <tr><td>3</td><td>India vs SA</td><td>Delhi</td><td>India</td></tr>
+            <tr><td>4</td><td>NZ vs Australia</td><td>Auckland</td><td>Australia</td></tr>
+            <tr><td>5</td><td>India vs England</td><td>Chennai</td><td>India</td></tr>
+        </table>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <h2>📞 Contact Us</h2>
+
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message"></textarea>
+            <button>Send</button>
+        </form>
     </section>
 
     <!-- Footer -->
